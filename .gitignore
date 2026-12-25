@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+data/raw/*
+data/bronze/*
+!data/raw/.gitkeep
+!data/bronze/.gitkeep
